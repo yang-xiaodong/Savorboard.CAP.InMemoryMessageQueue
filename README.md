@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img height="140" src="https://raw.githubusercontent.com/dotnetcore/CAP/master/docs/content/img/logo.svg?sanitize=true" />
 </p>
@@ -75,7 +77,7 @@ options.UseInMemoryMessageQueue();
 
 ---
 ## Sample
-See `samples/InMemorySample` for a minimal runnable example.
+See `samples/InMemorySample` for a minimal runnable example. It exposes `/Home/PublishAsync` and `/Home/PublishDelayAsync` to publish to the `inmemory.test` topic.
 
 ---
 ## Testing
